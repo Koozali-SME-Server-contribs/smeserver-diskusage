@@ -1,0 +1,30 @@
+<lexicon lang="nl">
+    <!-- vim: ft=xml:
+    -->
+
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Gebruikte opslagruimte</trans>
+    </entry>
+
+    <entry>
+        <base>IBAYS</base>
+        <trans>Informatie-baaien</trans>
+    </entry>
+
+    <entry>
+        <base>USERS</base>
+        <trans>Gebruikers</trans>
+    </entry>
+
+    <entry>
+        <base>USAGE</base>
+        <trans>Gebruik</trans>
+    </entry>
+
+    <entry>
+        <base>PATH</base>
+        <trans>Pad</trans>
+    </entry>
+
+</lexicon>

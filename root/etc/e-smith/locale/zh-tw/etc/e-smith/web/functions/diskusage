@@ -1,0 +1,30 @@
+<lexicon lang="zh-tw">
+    <!-- vim: ft=xml:
+    -->
+
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>磁碟用量</trans>
+    </entry>
+
+    <entry>
+        <base>IBAYS</base>
+        <trans>I-bays</trans>
+    </entry>
+
+    <entry>
+        <base>USERS</base>
+        <trans>使用者</trans>
+    </entry>
+
+    <entry>
+        <base>USAGE</base>
+        <trans>使用量</trans>
+    </entry>
+
+    <entry>
+        <base>PATH</base>
+        <trans>路徑</trans>
+    </entry>
+
+</lexicon>

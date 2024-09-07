@@ -1,0 +1,30 @@
+<lexicon lang="es">
+    <!-- vim: ft=xml:
+    -->
+
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>Disk usage</trans>
+    </entry>
+
+    <entry>
+        <base>IBAYS</base>
+        <trans>I-bays</trans>
+    </entry>
+
+    <entry>
+        <base>USERS</base>
+        <trans>Usuarios</trans>
+    </entry>
+
+    <entry>
+        <base>USAGE</base>
+        <trans>Uso</trans>
+    </entry>
+
+    <entry>
+        <base>PATH</base>
+        <trans>Ruta</trans>
+    </entry>
+
+</lexicon>

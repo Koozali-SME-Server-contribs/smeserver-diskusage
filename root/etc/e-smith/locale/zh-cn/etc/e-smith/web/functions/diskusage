@@ -1,0 +1,30 @@
+<lexicon lang="zh-cn">
+    <!-- vim: ft=xml:
+    -->
+
+    <entry>
+        <base>FORM_TITLE</base>
+        <trans>磁盘使用率</trans>
+    </entry>
+
+    <entry>
+        <base>IBAYS</base>
+        <trans>I-bays</trans>
+    </entry>
+
+    <entry>
+        <base>USERS</base>
+        <trans>用户</trans>
+    </entry>
+
+    <entry>
+        <base>USAGE</base>
+        <trans>使用率</trans>
+    </entry>
+
+    <entry>
+        <base>PATH</base>
+        <trans>路径</trans>
+    </entry>
+
+</lexicon>
