@@ -6,7 +6,7 @@ Summary: Disk usage panel for the SME Server
 %define name smeserver-diskusage
 Name: %{name}
 %define version 0.2.0
-%define release 7
+%define release 8
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -14,9 +14,9 @@ Group: Networking/Daemons
 Source: %{name}-%{version}.tar.xz
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArchitectures: noarch
-Requires: e-smith-base,  smeserver-release >= 9.0
-Requires: e-smith-formmagick
-BuildRequires: e-smith-devtools
+Requires: smeserver-base,  smeserver-release >= 9.0
+Requires: smeserver-formmagick
+BuildRequires: smeserver-devtools
 Obsoletes: dmc-mitel-diskusage
 AutoReqProv: no
 
@@ -24,6 +24,9 @@ AutoReqProv: no
 Disk usage panel showing filesystem, i-bay and user statistics.
 
 %changelog
+* Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 0.2.0-8.sme
+- Fix e-smith references in smeserver-diskusage [SME: 12732]
+
 * Sat Sep 07 2024 cvs2git.sh aka Brian Read <brianr@koozali.org> 0.2.0-7.sme
 - Roll up patches and move to git repo [SME: 12338]
 
