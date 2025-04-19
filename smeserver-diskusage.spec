@@ -5,8 +5,8 @@
 Summary: Disk usage panel for the SME Server
 %define name smeserver-diskusage
 Name: %{name}
-%define version 0.2.0
-%define release 8
+%define version 11.0.0
+%define release 2
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -24,6 +24,13 @@ AutoReqProv: no
 Disk usage panel showing filesystem, i-bay and user statistics.
 
 %changelog
+* Sat Apr 19 2025 Brian Read <brianr@koozali.org> 11.0.0-2.sme
+- Get the new SM2 code right - calling the old perl.
+- Update version to 11
+
+* Fri Apr 18 2025 Brian Read <brianr@koozali.org> 0.2.0-9.sme
+- Add in legacy panel code into SM2
+
 * Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 0.2.0-8.sme
 - Fix e-smith references in smeserver-diskusage [SME: 12732]
 
