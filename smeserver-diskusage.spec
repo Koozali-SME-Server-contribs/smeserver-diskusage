@@ -6,7 +6,7 @@ Summary: Disk usage panel for the SME Server
 %define name smeserver-diskusage
 Name: %{name}
 %define version 11.0.0
-%define release 2
+%define release 3
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -24,6 +24,9 @@ AutoReqProv: no
 Disk usage panel showing filesystem, i-bay and user statistics.
 
 %changelog
+* Wed May 13 2026 Jean-Philippe Pialasse <jpp@koozali.org> 11.0.0-3.sme
+- remove link to old panel, keeping code in place (used in SM2)
+
 * Sat Apr 19 2025 Brian Read <brianr@koozali.org> 11.0.0-2.sme
 - Get the new SM2 code right - calling the old perl.
 - Update version to 11

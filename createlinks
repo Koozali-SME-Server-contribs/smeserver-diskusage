@@ -14,10 +14,3 @@ foreach my $file (qw(
 #action needed in case we have a systemd unit
 event_link('systemd-default', $event, '10');
 event_link('systemd-reload', $event, '50');
-#action specific to this package
-#event_link('action', $event, '30');
-#services we need to restart
-#safe_symlink('restart', 'root/etc/e-smith/events/$event/services2adjust/<service>)
-#and Server Manager panel link
-panel_link('diskusage', 'manager');
-
